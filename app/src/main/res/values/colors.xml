@@ -13,6 +13,12 @@
     <color name="brand_teal_soft">#E7F4F1</color>
     <color name="brand_navy_soft">#EAF1FF</color>
     <color name="brand_red_soft">#FBEDEA</color>
+    <color name="campus_blue">#204EA0</color>
+    <color name="campus_teal">#086B60</color>
+    <color name="campus_amber">#8F4B13</color>
+    <color name="campus_sky">#DFECFF</color>
+    <color name="campus_mint">#D9F3ED</color>
+    <color name="campus_sand">#FFF0D5</color>
     <color name="brand_green_soft">#E7F4EE</color>
 
     <!-- 兼容旧命名，实际指向新品牌色 -->

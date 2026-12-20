@@ -15,7 +15,7 @@ import cn.edu.buaa.scp.ScpApp
 import cn.edu.buaa.scp.databinding.ActivityMainBinding
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
-/** 主界面：底部四个标签页（首页 / 账单 / 财务 / 设置）。卡务功能已合并进首页「其他」。 */
+/** 主界面。卡务功能位于首页「其他」。 */
 class MainActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityMainBinding
@@ -154,15 +154,16 @@ class MainActivity : AppCompatActivity() {
     companion object {
 
         private const val KEY_TAB = "tab"
-        private val TAGS = arrayOf("home", "bills", "finance", "settings")
+        private val TAGS = arrayOf("home", "bills", "finance", "campus", "settings")
         private val TAB_IDS = intArrayOf(
-            R.id.nav_home, R.id.nav_bills, R.id.nav_finance, R.id.nav_settings,
+            R.id.nav_home, R.id.nav_bills, R.id.nav_finance, R.id.nav_campus, R.id.nav_settings,
         )
 
         private fun createFragment(index: Int): Fragment = when (index) {
             0 -> HomeFragment()
             1 -> BillsFragment()
             2 -> FinanceFragment()
+            3 -> CampusFragment()
             else -> SettingsFragment()
         }
 
@@ -170,6 +171,7 @@ class MainActivity : AppCompatActivity() {
             0 -> "通财航"
             1 -> "账单"
             2 -> "财务"
+            3 -> "校园服务"
             else -> "设置"
         }
     }
